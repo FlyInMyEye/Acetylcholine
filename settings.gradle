@@ -1,0 +1,24 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        maven {
+            name = 'MinecraftForge'
+            url = 'https://maven.minecraftforge.net/'
+        }
+    }
+}
+
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '0.7.0'
+}
+
+rootProject.name = 'Acetylcholine'
+
+include 'acetylcholine_core'
+include 'acetylcholine_agent'
+include 'acetylcholine_sources'
+include 'acetylcholine_mappings'
+include 'acetylcholine_layers:v1201_v1202'
+include 'acetylcholine_layers:v1202_v1203'
+include 'acetylcholine_wrapper'
+include 'acetylcholine_new'

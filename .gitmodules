@@ -1,0 +1,28 @@
+[submodule "acetylcholine_core"]
+	path = acetylcholine_core
+	url = https://github.com/FlyInMyEye/Acetylcholine-core.git
+	branch = mercurius
+[submodule "acetylcholine_agent"]
+	path = acetylcholine_agent
+	url = https://github.com/FlyInMyEye/Acetylcholine-agent.git
+	branch = mercurius
+[submodule "acetylcholine_new"]
+	path = acetylcholine_new
+	url = https://github.com/FlyInMyEye/Acetylcholine-new.git
+	branch = mercurius
+[submodule "acetylcholine_sources"]
+	path = acetylcholine_sources
+	url = https://github.com/FlyInMyEye/Acetylcholine-sources.git
+	branch = mercurius
+[submodule "acetylcholine_wrapper"]
+	path = acetylcholine_wrapper
+	url = https://github.com/FlyInMyEye/Acetylcholine-wrapper.git
+	branch = mercurius
+[submodule "acetylcholine_mappings"]
+	path = acetylcholine_mappings
+	url = https://github.com/FlyInMyEye/Acetylcholine-mappings.git
+	branch = mercurius
+[submodule "acetylcholine_layers"]
+	path = acetylcholine_layers
+	url = https://github.com/FlyInMyEye/Acetylcholine-layers.git
+	branch = mercurius
